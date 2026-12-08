@@ -1,0 +1,18 @@
+@"
+# Secrets & environment variables
+.env
+.env.*
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite3
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+"@ | Out-File -Encoding utf8 .gitignore
